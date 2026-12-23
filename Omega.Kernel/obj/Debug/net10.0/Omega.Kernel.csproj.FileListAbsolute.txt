@@ -1,0 +1,11 @@
+C:\Users\MSI\Desktop\omega\Omega.Kernel\bin\Debug\net10.0\Omega.Kernel.deps.json
+C:\Users\MSI\Desktop\omega\Omega.Kernel\bin\Debug\net10.0\Omega.Kernel.dll
+C:\Users\MSI\Desktop\omega\Omega.Kernel\bin\Debug\net10.0\Omega.Kernel.pdb
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.AssemblyInfo.cs
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.dll
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\refint\Omega.Kernel.dll
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\Omega.Kernel.pdb
+C:\Users\MSI\Desktop\omega\Omega.Kernel\obj\Debug\net10.0\ref\Omega.Kernel.dll

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Omega.Kernel.Tests/Omega.Kernel.Tests.csproj" />
+  <Project Path="Omega.Kernel/Omega.Kernel.csproj" />
+</Solution>
