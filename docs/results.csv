@@ -1,0 +1,10 @@
+Scenario,Policy,SeedCount,MeanShippedLate,WorstShippedLate,MeanOpenOverdue,WorstOpenOverdue,MeanTotalTardiness,WorstTotalTardiness,MeanCycleTime,WorstCycleTime,MeanSteps,WorstSteps,MeanPairedTardinessDifference,SeedsWon,SeedsTied,SeedsLost
+Normal,FIFO,200,0.00,0,0.00,0,0.00,0,80.56,90,1166.22,1296,,,,
+Normal,EarliestDeadline,200,0.00,0,0.00,0,0.00,0,80.56,90,1166.22,1296,0.00,0,200,0
+Normal,NearestFirst,200,0.00,0,0.00,0,0.00,0,80.56,90,1166.22,1296,0.00,0,200,0
+Busy,FIFO,200,0.84,5,0.00,0,25.72,245,219.05,289,1166.22,1296,,,,
+Busy,EarliestDeadline,200,0.00,0,0.00,0,0.00,0,219.80,303,1166.22,1296,-25.72,90,110,0
+Busy,NearestFirst,200,4.48,10,0.00,0,1388.57,3725,214.40,285,1166.22,1296,1362.85,0,0,200
+Overload,FIFO,200,17.74,24,0.00,0,3509.48,5479,478.10,524,1166.22,1296,,,,
+Overload,EarliestDeadline,200,16.59,23,0.00,0,1619.52,3369,478.57,535,1166.22,1296,-1889.96,200,0,0
+Overload,NearestFirst,200,18.28,22,0.00,0,6497.87,8935,471.34,515,1166.22,1296,2988.39,0,0,200
